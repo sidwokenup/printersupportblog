@@ -7,14 +7,6 @@ const nextConfig: NextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
-  async rewrites() {
-    return [
-      {
-        source: "/printer-tips.html",
-        destination: "/printer-tips",
-      },
-    ];
-  },
   async headers() {
     return [
       {
@@ -245,33 +237,6 @@ const nextConfig: NextConfig = {
             key: "Content-Disposition",
             value: "inline"
           },
-          {
-            key: "X-Robots-Tag",
-            value: "noindex, nofollow"
-          }
-        ]
-      },
-      {
-        source: "/printer-tips",
-        headers: [
-          {
-            key: "X-Robots-Tag",
-            value: "noindex, nofollow"
-          }
-        ]
-      },
-      {
-        source: "/printer-tips/:path*",
-        headers: [
-          {
-            key: "X-Robots-Tag",
-            value: "noindex, nofollow"
-          }
-        ]
-      },
-      {
-        source: "/printer-tips.html",
-        headers: [
           {
             key: "X-Robots-Tag",
             value: "noindex, nofollow"

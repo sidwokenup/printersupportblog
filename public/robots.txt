@@ -13,8 +13,6 @@ Allow: /lp/
 Allow: /lp/*
 Allow: /printer-help
 Allow: /printer-help.html
-Allow: /printer-tips
-Allow: /printer-tips.html
 Allow: /
 
 User-agent: AdsBot-Google-Mobile
@@ -22,8 +20,6 @@ Allow: /lp/
 Allow: /lp/*
 Allow: /printer-help
 Allow: /printer-help.html
-Allow: /printer-tips
-Allow: /printer-tips.html
 Allow: /
 
 User-agent: Mediapartners-Google
@@ -31,8 +27,6 @@ Allow: /lp/
 Allow: /lp/*
 Allow: /printer-help
 Allow: /printer-help.html
-Allow: /printer-tips
-Allow: /printer-tips.html
 Allow: /
 
 # ==============================================================================
@@ -48,8 +42,6 @@ Disallow: /lp/
 Disallow: /lp/*
 Disallow: /printer-help
 Disallow: /printer-help.html
-Disallow: /printer-tips
-Disallow: /printer-tips.html
 
 # Western Search Engines (Block organic indexing of isolated landing pages)
 User-agent: Googlebot
@@ -58,8 +50,6 @@ Disallow: /lp/
 Disallow: /lp/*
 Disallow: /printer-help
 Disallow: /printer-help.html
-Disallow: /printer-tips
-Disallow: /printer-tips.html
 
 User-agent: Googlebot-Image
 Allow: /
@@ -67,8 +57,6 @@ Disallow: /lp/
 Disallow: /lp/*
 Disallow: /printer-help
 Disallow: /printer-help.html
-Disallow: /printer-tips
-Disallow: /printer-tips.html
 
 User-agent: Bingbot
 Allow: /
@@ -76,8 +64,6 @@ Disallow: /lp/
 Disallow: /lp/*
 Disallow: /printer-help
 Disallow: /printer-help.html
-Disallow: /printer-tips
-Disallow: /printer-tips.html
 
 User-agent: DuckDuckGo-Favicons-Bot
 Allow: /
@@ -92,8 +78,6 @@ Disallow: /lp/
 Disallow: /lp/*
 Disallow: /printer-help
 Disallow: /printer-help.html
-Disallow: /printer-tips
-Disallow: /printer-tips.html
 
 User-agent: YandexBot
 Allow: /
@@ -101,8 +85,6 @@ Disallow: /lp/
 Disallow: /lp/*
 Disallow: /printer-help
 Disallow: /printer-help.html
-Disallow: /printer-tips
-Disallow: /printer-tips.html
 
 User-agent: Yeti
 Allow: /
@@ -120,12 +102,8 @@ Disallow: /lp/
 Disallow: /lp/*
 Disallow: /printer-help
 Disallow: /printer-help.html
-Disallow: /printer-tips
-Disallow: /printer-tips.html
 Disallow: /printer-help
 Disallow: /printer-help.html
-Disallow: /printer-tips
-Disallow: /printer-tips.html
 
 User-agent: Applebot-Extended
 Allow: /

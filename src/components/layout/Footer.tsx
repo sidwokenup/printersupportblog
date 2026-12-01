@@ -2,14 +2,8 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { usePathname } from "next/navigation"
 
 export function Footer() {
-  const pathname = usePathname()
-  if (pathname === "/printer-tips" || pathname === "/printer-tips.html") {
-    return null
-  }
-
   const currentDate = "November 2026"
 
   return (
